@@ -1,0 +1,211 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3381fb6a27836fb4b92ebfe5d242039b, type: 3}
+  m_Name: DB
+  m_EditorClassIdentifier: 
+  leafColors:
+  - {r: 0.5019608, g: 0.5019608, b: 0, a: 1}
+  - {r: 0.3333333, g: 0.4196079, b: 0.1843137, a: 1}
+  - {r: 0.6784314, g: 1, b: 0.1843137, a: 1}
+  - {r: 0, g: 1, b: 0, a: 1}
+  - {r: 0.1333333, g: 0.5450981, b: 0.1333333, a: 1}
+  - {r: 0.1960784, g: 0.8039216, b: 0.1960784, a: 1}
+  - {r: 0.1803922, g: 0.5450981, b: 0.3411765, a: 1}
+  - {r: 0, g: 0.3921569, b: 0, a: 1}
+  - {r: 0.4196079, g: 0.5568628, b: 0.1372549, a: 1}
+  flowerColors:
+  - {r: 1, g: 0.6470588, b: 0, a: 1}
+  - {r: 1, g: 0.3882353, b: 0.2784314, a: 1}
+  - {r: 1, g: 0.4117647, b: 0.7058824, a: 1}
+  - {r: 1, g: 0, b: 1, a: 1}
+  - {r: 1, g: 0, b: 0, a: 1}
+  - {r: 0.627451, g: 0.1254902, b: 0.9411765, a: 1}
+  - {r: 0.3921569, g: 0.5843138, b: 0.9294118, a: 1}
+  - {r: 0.2509804, g: 0.8784314, b: 0.8156863, a: 1}
+  - {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  - {r: 1, g: 0.8431373, b: 0, a: 1}
+  barkColors:
+  - {r: 0.5450981, g: 0.2705882, b: 0.07450981, a: 1}
+  - {r: 0.627451, g: 0.3215686, b: 0.1764706, a: 1}
+  - {r: 0.8705883, g: 0.7215686, b: 0.5294118, a: 1}
+  - {r: 0.7215686, g: 0.5254902, b: 0.04313726, a: 1}
+  - {r: 0.8039216, g: 0.5215687, b: 0.2470588, a: 1}
+  - {r: 0.8235295, g: 0.7058824, b: 0.5490196, a: 1}
+  - {r: 0.6470588, g: 0.1647059, b: 0.1647059, a: 1}
+  fruitColors:
+  - {r: 0, g: 0, b: 1, a: 1}
+  - {r: 0.8627452, g: 0.07843138, b: 0.2352941, a: 1}
+  - {r: 0.5803922, g: 0, b: 0.8274511, a: 1}
+  - {r: 0.2941177, g: 0, b: 0.509804, a: 1}
+  - {r: 1, g: 0.627451, b: 0.4784314, a: 1}
+  - {r: 1, g: 0.8431373, b: 0, a: 1}
+  - {r: 0.6980392, g: 0.1333333, b: 0.1333333, a: 1}
+  - {r: 1, g: 0.6470588, b: 0, a: 1}
+  - {r: 0.482353, g: 0.4078432, b: 0.9333334, a: 1}
+  mushroomColors:
+  - {r: 0.8235295, g: 0.4117647, b: 0.1176471, a: 1}
+  - {r: 1, g: 0.4980392, b: 0.3137255, a: 1}
+  - {r: 0.6470588, g: 0.1647059, b: 0.1647059, a: 1}
+  - {r: 0.5450981, g: 0, b: 0, a: 1}
+  - {r: 1, g: 0.8431373, b: 0, a: 1}
+  - {r: 0.854902, g: 0.6470588, b: 0.1254902, a: 1}
+  - {r: 0.8039216, g: 0.3607843, b: 0.3607843, a: 1}
+  - {r: 0.482353, g: 0.4078432, b: 0.9333334, a: 1}
+  - {r: 0.6862745, g: 0.9333334, b: 0.9333334, a: 1}
+  - {r: 0.4, g: 0.2, b: 0.6, a: 1}
+  - {r: 0.5450981, g: 0.2705882, b: 0.07450981, a: 1}
+  - {r: 0.1803922, g: 0.5450981, b: 0.3411765, a: 1}
+  - {r: 0, g: 0, b: 0.5019608, a: 1}
+  elementColors:
+  - {r: 1, g: 0.7137255, b: 0.7568628, a: 1}
+  - {r: 0.5450981, g: 0, b: 0, a: 1}
+  - {r: 0, g: 1, b: 0.4980392, a: 1}
+  - {r: 0, g: 0.3921569, b: 0, a: 1}
+  - {r: 0.5294118, g: 0.8117647, b: 0.9803922, a: 1}
+  - {r: 0.2509804, g: 0.4117647, b: 0.8784314, a: 1}
+  - {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  - {r: 0.72156864, g: 0.5294118, b: 0.039215688, a: 1}
+  flowerModels:
+  - {fileID: -8583324830614049022, guid: 41191fbb96dd20e48aaec5dd909e9da0, type: 3}
+  - {fileID: 1881125385508326797, guid: 5d9e5b7b78838884eaa4c1d34c2fbc1f, type: 3}
+  - {fileID: 6527052998293506521, guid: 089cd0b3092da274abb27cd95bb60a15, type: 3}
+  - {fileID: -6067114061711672773, guid: 3c53fe35ac2fe0842b0d804e279286f4, type: 3}
+  - {fileID: 5270647327888907875, guid: 61546839f861698419d02dcbee664163, type: 3}
+  - {fileID: 7622970136405955792, guid: b8e945f352611954ea32242ec6b61c1d, type: 3}
+  - {fileID: -4050921808977380928, guid: 3ec0317ff581431429d8db370ffc80f7, type: 3}
+  - {fileID: 6380697309018195274, guid: e54923ee69e14d74eabdd6684ad2395c, type: 3}
+  - {fileID: -6492786702721000681, guid: 7acdaddd2820ea54fbdd444495050cb8, type: 3}
+  leafModels:
+  - {fileID: 4593903035150731022, guid: a928ceeaed71ab9468f8311601a82098, type: 3}
+  - {fileID: -742508725984482626, guid: 93312bc174fc37d40ae0b00cc9e74fba, type: 3}
+  - {fileID: -4705905219849773768, guid: bf5454150532dc74c9be064d43b9824a, type: 3}
+  - {fileID: -8210914689591487973, guid: b44a7871c7cddeb4ab79915b103ef67c, type: 3}
+  - {fileID: -6050118869877995759, guid: f66ea73f2c8c32a49bf8abee54532d87, type: 3}
+  - {fileID: -941088728346454385, guid: cb421cd4e6fc9414987e7b2995b23c91, type: 3}
+  - {fileID: -2573565628123925956, guid: d9a66facb3c90974096640264ff3155b, type: 3}
+  - {fileID: -2653806552208894910, guid: 054122f7caaf8af48bd7f5e8159cca41, type: 3}
+  barkModels:
+  - {fileID: -5495902117074765545, guid: 6d118082282fa5c43a37bbff1534a2e5, type: 3}
+  fruitModels:
+  - {fileID: 2879301543520651094, guid: a9297f12be234134fa68fc55f987e2d9, type: 3}
+  - {fileID: 6784182659196710994, guid: 3e411613b1e10d8469efefcbb0598ea9, type: 3}
+  - {fileID: -2810666631066437292, guid: 314dad9a72bb4ee42ba92647e3403da5, type: 3}
+  - {fileID: -8705749304769907605, guid: dc3c567160d1cca419446ee576008f35, type: 3}
+  - {fileID: 8590917907708464272, guid: 3a371015f2948a94eaaa67873a63ece3, type: 3}
+  mushroomModels:
+  - {fileID: -1917267448016340913, guid: 56a64115d16d64141ba4a3c63c5abefb, type: 3}
+  - {fileID: -1487001887881868110, guid: 07cba9f38d1b8f94fa02fd9e9d35dd86, type: 3}
+  - {fileID: 8724927068255360026, guid: 1cdaf0ab0965e8d41b5c71bd8c777fcd, type: 3}
+  - {fileID: -7176468012659803922, guid: dfd14a4e6fdf9ce459b49966967070db, type: 3}
+  - {fileID: -45574253104368647, guid: be9431c20febacc46ad84f498bac93e2, type: 3}
+  flowerImages:
+  - {fileID: 21300000, guid: 61b7e669e8604124f9371ba6a647adbf, type: 3}
+  - {fileID: 21300000, guid: b83527a3951ed384aae76d4641e06c9f, type: 3}
+  - {fileID: 21300000, guid: c645175c5d0e5134280840297506021f, type: 3}
+  - {fileID: 21300000, guid: 0bbb39bff3349a6479ed64c88c185321, type: 3}
+  - {fileID: 21300000, guid: 6cfcbf46baf172541ab1efbb48646829, type: 3}
+  - {fileID: 21300000, guid: 68a00c62aedc15447b7127e6631c35ac, type: 3}
+  - {fileID: 21300000, guid: b4fc5a6b99d109146846951209dff53e, type: 3}
+  - {fileID: 21300000, guid: 7f79886bc6ef2d8428c1b78907ae76e8, type: 3}
+  - {fileID: 21300000, guid: 10142e5daa5eca2409d1e35585c11da5, type: 3}
+  leafImages:
+  - {fileID: 21300000, guid: a54a71bf07bce4e4d8c3b349e5cce492, type: 3}
+  - {fileID: 21300000, guid: b38c45888d21a3f40a4ace5f2dcf7203, type: 3}
+  - {fileID: 21300000, guid: 012eb729a58793141b37c266d863cf42, type: 3}
+  - {fileID: 21300000, guid: 4d6c26197142fb841813ef0cfe01aadd, type: 3}
+  - {fileID: 21300000, guid: a1ff887776b2dc947bc4e62678cb32c9, type: 3}
+  - {fileID: 21300000, guid: 50a6044fd90724949ac9d049e7647662, type: 3}
+  - {fileID: 21300000, guid: e4d81ac4c3df1e443921aca5d426bcc8, type: 3}
+  - {fileID: 21300000, guid: 09879d6b3bfe9dc4f834fabf0557b3ce, type: 3}
+  barkImages:
+  - {fileID: 21300000, guid: f7c1e5d960f325341ac72fef1565a9e6, type: 3}
+  fruitImages:
+  - {fileID: 21300000, guid: cf8a84d8d3b8ba546b827ec21846dbca, type: 3}
+  - {fileID: 21300000, guid: cc62568d871f3604f9b184aff4924b34, type: 3}
+  - {fileID: 21300000, guid: 1d711c0cd9ca4204681b285b4891f02a, type: 3}
+  - {fileID: 21300000, guid: 3ebdd888598a4cf479c3e3ec67caaea8, type: 3}
+  - {fileID: 21300000, guid: 269f78af662eb814bb0d69b07ce2fb06, type: 3}
+  - {fileID: 21300000, guid: 3980a2ef2439bb3418ed1ba6675fd820, type: 3}
+  mushroomImages:
+  - {fileID: 21300000, guid: f69fcaeb7c253f143a0de1b26ec9ca56, type: 3}
+  - {fileID: 21300000, guid: e5aedbeee47d91145968eb4c4ef3b70e, type: 3}
+  - {fileID: 21300000, guid: c20333c81afd97941802efca933a9b94, type: 3}
+  - {fileID: 21300000, guid: 8a1f04dca8488e64ebe56b92e482f057, type: 3}
+  - {fileID: 21300000, guid: f36d7133c3600ec4eb5e1b6bd5874c84, type: 3}
+  itemsList:
+  - id: 2
+    name: head extract
+    description: 
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    colorPos: {x: 0, y: 0}
+    thumbnail: {fileID: 21300000, guid: f6cd8fbc49c1d6a47b85c5c8fd1c69bc, type: 3}
+    extraThumbnail: {fileID: 0}
+  - id: 2
+    name: body extract
+    description: 
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    colorPos: {x: 0, y: 0}
+    thumbnail: {fileID: 21300000, guid: 8ca4f7e5e0696c44a9e32ff07a28d655, type: 3}
+    extraThumbnail: {fileID: 0}
+  - id: 2
+    name: mind extract
+    description: 
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    colorPos: {x: 0, y: 0}
+    thumbnail: {fileID: 21300000, guid: a5e6e3db55cb0ad478c5fd1376ad40b3, type: 3}
+    extraThumbnail: {fileID: 0}
+  - id: 2
+    name: limbs extract
+    description: 
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    colorPos: {x: 0, y: 0}
+    thumbnail: {fileID: 21300000, guid: d011ec8b123eb5c48b22dc9c8906247b, type: 3}
+    extraThumbnail: {fileID: 0}
+  - id: 3
+    name: element extract
+    description: 
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    colorPos: {x: 0, y: 0}
+    thumbnail: {fileID: 21300000, guid: 16354230511d1dd40a8d9506a6406876, type: 3}
+    extraThumbnail: {fileID: 0}
+  itemImages:
+  - {fileID: 21300000, guid: f6cd8fbc49c1d6a47b85c5c8fd1c69bc, type: 3}
+  - {fileID: 21300000, guid: 8ca4f7e5e0696c44a9e32ff07a28d655, type: 3}
+  - {fileID: 21300000, guid: a5e6e3db55cb0ad478c5fd1376ad40b3, type: 3}
+  - {fileID: 21300000, guid: d011ec8b123eb5c48b22dc9c8906247b, type: 3}
+  - {fileID: 21300000, guid: 16354230511d1dd40a8d9506a6406876, type: 3}
+  - {fileID: 21300000, guid: 970b95f8b7983994f84e82aebe6691f6, type: 3}
+  - {fileID: 21300000, guid: 1aa25cd8e4bb4994784209ace877b62f, type: 3}
+  - {fileID: 21300000, guid: 1bb390168118cbc4fabbba5b03709b84, type: 3}
+  - {fileID: 21300000, guid: 981eba7b741ee7148858ec25fd393724, type: 3}
+  - {fileID: 21300000, guid: 9d402662cb9b5494694d9631dcb320d3, type: 3}
+  - {fileID: 21300000, guid: bb689782ed47cef41b745a94aac3a31f, type: 3}
+  - {fileID: 21300000, guid: 263f26a468523fe4bada19bf51404cf0, type: 3}
+  ingredientsList: []
+  elementMats:
+  - {fileID: 2100000, guid: 8ff96ffb32d3ef0488bafd2b8ff8bf3f, type: 2}
+  - {fileID: 2100000, guid: 17d0b905e131c0141a0790a7eaa8a2a4, type: 2}
+  - {fileID: 2100000, guid: a9dfca486bff28e45a545c22b64175d5, type: 2}
+  - {fileID: 2100000, guid: 94d0219fa541fe74fa4aab95fa3d32bd, type: 2}
+  - {fileID: 2100000, guid: e8f8daa9b0c63264091691b120270b7d, type: 2}
+  - {fileID: 2100000, guid: cb485eedfc022e648b9113c68b0e4c1a, type: 2}
+  - {fileID: 2100000, guid: 6f7c4669095b3dd4ab52f7a10d7d5a57, type: 2}
+  - {fileID: 2100000, guid: 9f3fccc640165454fbf800f484aaa364, type: 2}
+  RefreshDictionaries: 0
+  ReloadItems: 0
+  ReloadItemImages: 0
+  ReloadColors: 0
